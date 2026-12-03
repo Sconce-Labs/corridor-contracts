@@ -16,3 +16,5 @@ tests/circuits/**/target/*
 Thumbs.db
 .idea/
 .vscode/settings.json
+__pycache__/
+*.pyc
